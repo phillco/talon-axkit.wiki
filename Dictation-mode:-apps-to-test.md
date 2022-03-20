@@ -4,6 +4,7 @@ When testing the latest version of accessibility dictation, here is a good sampl
 
 - TextEdit (both plain and rich text)
 - Notes.app, Messages.app, Reminders
+- Raw <textarea>s and input fields on websites (e.g. GitHub PR comment field, Reddit comment area)
 
 ## Moderate
 
@@ -12,7 +13,7 @@ When testing the latest version of accessibility dictation, here is a good sampl
 * Chrome: URL bar
 * IDEs: JetBrains editors, VSCode
 * Websites:
-  * Raw <textarea> (GitHub PR comment field, Reddit comment area)
+  * Any javascript-based rich text editing input fields
   * Google Search text field
   * Gmail's reply field, compose window
   * Google Docs comment box, the "event title" field in Google Calendar's "create new event" pop up
