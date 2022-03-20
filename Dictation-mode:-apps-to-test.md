@@ -4,7 +4,7 @@ When testing the latest version of accessibility dictation, here is a good sampl
 
 - TextEdit (both plain and rich text)
 - Notes.app, Messages.app, Reminders
-- Raw <textarea>s and input fields on websites (e.g. GitHub PR comment field, Reddit comment area)
+- Any native/raw text areas/input fields on websites that are not WYSIWYG/rich text (e.g. GitHub PR comment field, Reddit comment area)
 
 ## Moderate
 
