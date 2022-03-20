@@ -17,6 +17,7 @@ When testing the latest version of accessibility dictation, here is a good sampl
   * Google Search text field
   * Gmail's reply field, compose window
   * Google Docs comment box, the "event title" field in Google Calendar's "create new event" pop up
+* Apple Mail or other native apps that use content-editable text areas for editing (use `AXTextMarkerRef` / `AXTextMarkerRange` etc.)
 
 ## Hard
 
