@@ -24,6 +24,6 @@ When testing the latest version of accessibility dictation, here is a good sampl
 
 ## Notes
 
-This is sort of arbitrarily sorted by applications at the maintainers use the most.
+This is sort of arbitrarily populated/ sorted by applications at the maintainers use the most.
 
 "Easy, moderate, and hard" is based on how complicated an app's input model is (complex rich text with tables/images/etc is much more difficult) and how native it is.
