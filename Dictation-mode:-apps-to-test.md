@@ -13,7 +13,7 @@ When testing the latest version of accessibility dictation, here is a good sampl
 * Chrome: URL bar
 * IDEs: JetBrains editors, VSCode
 * Websites:
-  * Any javascript-based rich text editing input fields
+  * Any javascript-based WYSIWYG/rich text editing input fields
   * Google Search text field
   * Gmail's reply field, compose window
   * Google Docs comment box, the "event title" field in Google Calendar's "create new event" pop up
