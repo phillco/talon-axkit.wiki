@@ -3,5 +3,8 @@ This is wishlist of all features we'd like to eventually have for accessibility-
 Wherever possible please provide video links that demonstrate the feature.
 
 - ["Resume with"](https://youtu.be/aU_B4KMl-DM?t=28), from Dragon
-- "Correct <word>", from Dragon (requires UI, and speech engine alternates?)
-- "What did I say?" (Dragon plays back the recording of what you said for a particular word.)
+- "Correct <word>", from Dragon (requires UI, and speech engine alternates?) (need a video here)
+
+## Low priority
+
+- "What did I say?" (Dragon plays back the recording of what you said for a particular word.) how useful is this?
